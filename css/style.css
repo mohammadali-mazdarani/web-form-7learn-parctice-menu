@@ -1,0 +1,99 @@
+a{
+    text-decoration: none ;
+}
+
+li{
+list-style: none;
+}
+
+ul,li,ol{
+margin: 0;
+padding: 0;
+list-style: none;
+}
+
+/*-----------------------*/
+
+@font-face {
+
+    font-family: "Dana-Regular";
+
+    src: url(../font/Webfonts/woff/Dana-Regular.woff) format("woff");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+.div_1{
+
+width: 1520px ;
+
+height: 400px ;
+
+background-color: bisque;
+
+position: relative;
+
+}
+
+.nav_1{
+
+width: 1480px;
+
+height: 80px;
+
+background-color: rgb(215, 180, 248);
+
+margin: 20px;
+
+position: absolute;
+
+top: 10px;
+
+}
+
+.material-symbols-outlined{
+
+    top: 27px;
+
+    right: 10px;
+
+position: relative;
+
+}
+
+nav {
+
+  display: inline-block;
+
+  position: absolute;
+
+}
+
+.ul_1 li{
+
+display: inline;
+
+padding: 30px; 
+
+position: relative;
+
+right: 30px;
+
+}
+
+/* .sub_menu_1 li{
+
+display: block;
+
+} */
+
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+
