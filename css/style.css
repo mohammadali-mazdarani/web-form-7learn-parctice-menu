@@ -1,72 +1,65 @@
-a{
-    text-decoration: none ;
-}
-
-li{
-list-style: none;
+@font-face {
+	font-family: 'dana';
+	font-style: normal;
+	font-weight: normal;
+	src: url('../woff2/Dana-Regular.woff2') format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+		 url('../woff/Dana-Regular.woff') format('woff');  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
 }
 
 ul,li,ol{
-margin: 0;
-padding: 0;
-list-style: none;
+
+margin: 0 ;
+
+padding: 0 ;
+
+list-style: none ;
+
+/* font: dana ; */
 }
 
-/*-----------------------*/
+a{
 
-@font-face {
+text-decoration: none ;
 
-    font-family: "Dana-Regular";
-
-    src: url(../font/Webfonts/woff/Dana-Regular.woff) format("woff");
-    font-weight: normal;
-    font-style: normal;
 }
-
-
 .div_1{
 
-width: 1520px ;
+width: 1400px;
 
-height: 400px ;
+height: 600px;
 
-background-color: bisque;
+background-color: rgb(210, 191, 228);
 
-position: relative;
+  margin: 0 auto;
+
+  margin-top: 10px;
+
+  position: absolute;
 
 }
 
 .nav_1{
 
-width: 1480px;
+background-color: rgb(209, 239, 164);
 
-height: 80px;
+  margin: 0 auto;
 
-background-color: rgb(215, 180, 248);
+  margin-top: 20px ;
 
-margin: 20px;
+  padding: 20px;
 
-position: absolute;
-
-top: 10px;
+  position: relative;;
 
 }
 
-.material-symbols-outlined{
+.ul_1{
 
-    top: 27px;
+  position: relative;
 
-    right: 10px;
+  right: 30px;
 
-position: relative;
+  top: -14px ;
 
-}
-
-nav {
-
-  display: inline-block;
-
-  position: absolute;
 
 }
 
@@ -74,26 +67,64 @@ nav {
 
 display: inline;
 
-padding: 30px; 
-
-position: relative;
-
-right: 30px;
+margin: 10px;
 
 }
 
-/* .sub_menu_1 li{
+.sub_menu li{
 
 display: block;
 
-} */
-
-
-.material-symbols-outlined {
-  font-variation-settings:
-  'FILL' 0,
-  'wght' 400,
-  'GRAD' 0,
-  'opsz' 24
 }
 
+.li_sub_menu{
+
+position: relative;
+
+}
+
+ .sub_menu{
+
+  min-width: 120px;
+
+  /* min-height: 200px; */
+
+position:absolute;
+
+background-color: blanchedalmond;
+
+     right: -20px; 
+    top: 43px;
+white-space:nowrap ;
+
+/* display: none; */
+
+box-shadow: 1px 1px 1px black;
+
+display: none;
+
+ }
+
+
+
+ .material-symbols-outlined{
+
+position: relative ;
+
+top: 10px;
+
+ }
+
+ .li_sub_menu:hover .sub_menu {
+  display: block;
+}
+
+.div_2{
+
+display: inline;
+
+position: relative;
+
+left: -400px;
+
+}
