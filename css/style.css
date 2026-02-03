@@ -2,8 +2,14 @@
 	font-family: 'dana';
 	font-style: normal;
 	font-weight: normal;
-	src: url('../woff2/Dana-Regular.woff2') format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
-		 url('../woff/Dana-Regular.woff') format('woff');  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+	src: url('../font/Webfonts/woff2/Dana-Regular.woff2') format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+		 url('../font/Webfonts/woff/Dana-Regular.woff') format('woff');  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+}
+
+*{
+
+font-family: dana;
+
 }
 
 ul,li,ol{
@@ -24,31 +30,35 @@ text-decoration: none ;
 }
 .div_1{
 
-width: 1400px;
+width: 1000px;
 
 height: 600px;
 
-background-color: rgb(210, 191, 228);
+background-color: rgb(252, 251, 252);
 
   margin: 0 auto;
+
+  margin-right: 100px;
 
   margin-top: 10px;
 
   position: absolute;
-
 }
 
 .nav_1{
 
-background-color: rgb(209, 239, 164);
+background-color: #E3EEFC;
 
   margin: 0 auto;
 
   margin-top: 20px ;
 
-  padding: 20px;
+  padding: 3px;
 
-  position: relative;;
+  position: relative;
+
+  border-top-left-radius: 8px;
+border-bottom-left-radius: 8px;
 
 }
 
@@ -58,7 +68,7 @@ background-color: rgb(209, 239, 164);
 
   right: 30px;
 
-  top: -14px ;
+  top: -20px ;
 
 
 }
@@ -91,15 +101,16 @@ position: relative;
 
 position:absolute;
 
-background-color: blanchedalmond;
+background-color: rgb(255, 255, 254);
 
      right: -20px; 
-    top: 43px;
+    top: 35px;
 white-space:nowrap ;
 
 /* display: none; */
 
-box-shadow: 1px 1px 1px black;
+box-shadow: -5px 4px 19px 3px #a79f9f;
+
 
 display: none;
 
@@ -121,10 +132,35 @@ top: 10px;
 
 .div_2{
 
+box-sizing: border-box;
+
+background-color: #69A5F1;
+
 display: inline;
 
 position: relative;
 
-left: -400px;
+left: -386px;
+
+/* border: 3px solid black ; */
+border-top-left-radius: 8px;
+border-bottom-left-radius: 8px;
+padding: 18px;
+
+top: 4px;
 
 }
+
+.div_2_li_2_1{
+position: relative;
+
+right:12px ;
+
+} 
+
+.div_2_li_2_2{
+position: relative;
+
+left:12px ;
+
+}  
